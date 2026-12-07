@@ -108,11 +108,11 @@ em{font-style:italic}
 
 
 /* faixa de serviços passando */
-.laufband{background:var(--marfim);overflow:hidden;padding:clamp(26px,4vw,48px) 0 0;user-select:none}
-.lauf{display:flex;width:max-content;animation:laufen 38s linear infinite}
+.laufband{background:var(--marfim);overflow:hidden;padding:30px 0 0;user-select:none}
+.lauf{display:flex;width:max-content;animation:laufen 48s linear infinite;border-top:1px solid rgba(43,11,26,.16);border-bottom:1px solid rgba(43,11,26,.16)}
 .laufband:hover .lauf{animation-play-state:paused}
-.lauf span{font:italic 400 clamp(34px,5.4vw,84px)/1.15 var(--serif);color:#d0668f;white-space:nowrap;padding-right:.5em}
-.lauf span b{font-style:normal;color:var(--ouro);font-size:.5em;vertical-align:.35em;padding-left:.5em}
+.lauf span{font:italic 400 clamp(24px,2.3vw,34px)/1.55 var(--serif);color:#bd7593;white-space:nowrap;padding:12px .7em 12px 0}
+.lauf span b{font-style:normal;color:var(--ouro);font-size:.55em;vertical-align:.35em;padding-left:.5em}
 @keyframes laufen{to{transform:translateX(-50%)}}
 
 /* seções gerais */
