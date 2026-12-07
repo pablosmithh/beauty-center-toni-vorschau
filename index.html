@@ -9,13 +9,13 @@
 <meta name="theme-color" content="#f7e6ea">
 <meta property="og:title" content="Beauty Center Toni · Olten">
 <meta property="og:description" content="Extensions, die man nicht sieht. Nur das Wow. Extensions, Nägel und Pediküre in Olten.">
-<meta property="og:image" content="https://pablosmithh.github.io/beauty-center-toni-vorschau/media/nachher-v2.webp">
+<meta property="og:image" content="https://pablosmithh.github.io/beauty-center-toni-vorschau/media/toni-sessel-v3.webp">
 <meta property="og:type" content="website">
 <link rel="preload" href="fonts/bodoni-moda-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="media/nachher-v2.webp" as="image">
+<link rel="preload" href="media/toni-sessel-v3.webp" as="image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BeautySalon","name":"Beauty Center Toni Krasimirova",
-"image":"https://pablosmithh.github.io/beauty-center-toni-vorschau/media/nachher-v2.webp","telephone":"+41782110711","priceRange":"CHF 15–689",
+"image":"https://pablosmithh.github.io/beauty-center-toni-vorschau/media/toni-sessel-v3.webp","telephone":"+41782110711","priceRange":"CHF 15–689",
 "address":{"@type":"PostalAddress","streetAddress":"Neumattstrasse 1","postalCode":"4600","addressLocality":"Olten","addressCountry":"CH"},
 "openingHoursSpecification":[
 {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"09:00","closes":"20:00"},
@@ -61,17 +61,17 @@ em{font-style:italic}
 .topo .btn{min-height:44px;padding:0 20px;font-size:14px}
 
 /* TOPO: o espelho */
-.hero{position:relative;min-height:max(100svh,700px);overflow:hidden;background:radial-gradient(120% 90% at 60% 30%,#fff3f5 0%,var(--blush) 45%,#f1d3db 100%);isolation:isolate}
-.hero-rosen{position:absolute;inset:-6%;background:url(media/toni-wand.webp) 50% 30%/cover;filter:blur(38px) saturate(1.15);opacity:.42;z-index:-2;-webkit-mask:radial-gradient(60% 70% at 58% 45%,#000 20%,transparent 75%);mask:radial-gradient(60% 70% at 58% 45%,#000 20%,transparent 75%)}
+.hero{position:relative;min-height:max(100svh,600px);overflow:hidden;background:radial-gradient(120% 90% at 60% 30%,#fff3f5 0%,var(--blush) 45%,#f1d3db 100%);isolation:isolate}
+.hero-rosen{position:absolute;inset:-6%;background:url(media/toni-wand-v3.webp) 50% 30%/cover;filter:blur(38px) saturate(1.15);opacity:.42;z-index:-2;-webkit-mask:radial-gradient(60% 70% at 58% 45%,#000 20%,transparent 75%);mask:radial-gradient(60% 70% at 58% 45%,#000 20%,transparent 75%)}
 .regua{position:absolute;left:calc(var(--pad) - 10px);top:0;bottom:0;width:1px;background:var(--linha);z-index:1}
 .regua span{position:absolute;left:-9px;top:50%;writing-mode:vertical-rl;transform:translateY(-50%) rotate(180deg);font-size:14px;letter-spacing:.16em;font-weight:600;background:var(--blush);padding:12px 0;white-space:nowrap}
-.riesig{position:absolute;left:50%;bottom:-.2em;transform:translateX(-50%);margin:0;font:400 clamp(180px,34vw,620px)/0.8 var(--serif);letter-spacing:-.02em;color:var(--berry);z-index:1;white-space:nowrap;user-select:none;pointer-events:none;display:flex}
+.riesig{position:absolute;left:50%;bottom:-.2em;transform:translateX(-50%);margin:0;font:400 clamp(180px,min(34vw,52svh),620px)/0.8 var(--serif);letter-spacing:-.02em;color:var(--berry);z-index:1;white-space:nowrap;user-select:none;pointer-events:none;display:flex}
 .riesig span{display:inline-block;transform:translateY(110%);transition:transform 1.3s var(--ease)}
 .pronto .riesig span{transform:none}
 .riesig span:nth-child(2){transition-delay:.26s}.riesig span:nth-child(3){transition-delay:.52s}.riesig span:nth-child(4){transition-delay:.78s}
-.hero-text{position:absolute;left:calc(var(--pad) + 26px);top:clamp(120px,19vh,190px);width:min(34vw,470px);z-index:3}
+.hero-text{position:absolute;left:calc(var(--pad) + 26px);top:max(104px,16svh);width:min(34vw,470px);z-index:3}
 .hero-text .k-caps{color:var(--suave)}
-.hero h1{font:400 clamp(38px,4.3vw,70px)/1.02 var(--serif);margin:18px 0 22px;letter-spacing:-.01em}
+.hero h1{font:400 clamp(36px,min(4.3vw,7.4svh),70px)/1.02 var(--serif);margin:14px 0 18px;letter-spacing:-.01em}
 .hero h1 .z{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .z>span{display:block;transform:translateY(105%);transition:transform 1.1s var(--ease)}
 .hero.pronto h1 .z>span{transform:none}
@@ -83,7 +83,7 @@ em{font-style:italic}
 .einblend{opacity:0;transform:translateY(18px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .pronto .einblend{opacity:1;transform:none}
 
-.spiegel{position:absolute;left:58%;bottom:6vh;transform:translateX(-50%) scale(.94);opacity:0;width:clamp(250px,26vw,430px);aspect-ratio:9/14.4;z-index:2;transition:transform 1.4s var(--ease) .35s,opacity 1.2s var(--ease) .35s;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.spiegel{position:absolute;left:58%;bottom:6vh;transform:translateX(-50%) scale(.94);opacity:0;width:clamp(200px,min(26vw,calc((100svh - 200px) / 1.6)),430px);aspect-ratio:9/14.4;z-index:2;transition:transform 1.4s var(--ease) .35s,opacity 1.2s var(--ease) .35s;touch-action:pan-y;cursor:default;user-select:none;-webkit-user-select:none}
 .pronto .spiegel{transform:translateX(-50%);opacity:1}
 .glas{position:absolute;inset:0;border-radius:50%/34%;overflow:hidden;background:#e9cfd6;box-shadow:0 0 0 5px #fff,0 0 18px 6px rgba(255,255,255,.9),0 50px 90px -30px rgba(70,8,36,.55);-webkit-mask-image:-webkit-radial-gradient(white,black)}
 .licht{position:absolute;inset:-6px;border-radius:50%/34%;pointer-events:none;box-shadow:0 0 50px 16px rgba(255,214,230,.95),0 0 120px 40px rgba(255,150,190,.45);animation:atmen 4.2s var(--seno) infinite}
@@ -105,6 +105,15 @@ em{font-style:italic}
 .karte .seta{width:44px;height:44px;flex:none}
 .zaehler{position:absolute;right:var(--pad);bottom:5vh;z-index:3;display:flex;gap:14px;align-items:center;font-size:14px;letter-spacing:.2em;font-weight:600}
 .zaehler i{display:block;width:60px;height:1px;background:var(--berry)}
+
+
+/* faixa de serviços passando */
+.laufband{background:var(--marfim);overflow:hidden;padding:clamp(26px,4vw,48px) 0 0;user-select:none}
+.lauf{display:flex;width:max-content;animation:laufen 38s linear infinite}
+.laufband:hover .lauf{animation-play-state:paused}
+.lauf span{font:italic 400 clamp(34px,5.4vw,84px)/1.15 var(--serif);color:#d0668f;white-space:nowrap;padding-right:.5em}
+.lauf span b{font-style:normal;color:var(--ouro);font-size:.5em;vertical-align:.35em;padding-left:.5em}
+@keyframes laufen{to{transform:translateX(-50%)}}
 
 /* seções gerais */
 section{position:relative}
@@ -236,9 +245,23 @@ section{position:relative}
 .adresse{font:400 clamp(26px,2.4vw,36px)/1.15 var(--serif);margin:0 0 16px;font-style:normal}
 .besuch .btn{margin:8px 8px 0 0}
 
+
+.karte-map{position:relative;margin-top:clamp(40px,5vw,64px);height:clamp(300px,38vw,460px);border-radius:24px;overflow:hidden;background:#efdde2;box-shadow:0 40px 80px -40px rgba(43,11,26,.45),inset 0 0 0 1px var(--linha)}
+.karte-map img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.12) saturate(1.15);transform:scale(1.04);transition:transform 1.6s var(--ease)}
+.karte-map:hover img{transform:scale(1.08)}
+.osm{position:absolute;left:14px;bottom:12px;z-index:2;font-size:14px;color:var(--berry);background:rgba(253,247,245,.8);padding:3px 8px;border-radius:999px}
+.karte-map::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 80px rgba(247,230,234,.7)}
+.pin{position:absolute;left:50%;top:calc(50% + 8px);transform:translate(-50%,-100%);z-index:2;pointer-events:none;display:grid;justify-items:center}
+.pin span{background:var(--berry);color:var(--marfim);font:600 14px var(--sans);padding:10px 16px;border-radius:999px;white-space:nowrap;box-shadow:0 14px 30px -10px rgba(43,11,26,.6)}
+.pin i{width:16px;height:16px;border-radius:50%;background:var(--pink);margin-top:8px;box-shadow:0 0 0 6px rgba(255,47,134,.25);animation:puls 2s var(--seno) infinite}
+@keyframes puls{50%{box-shadow:0 0 0 14px rgba(255,47,134,0)}}
+.karte-map a{position:absolute;right:16px;bottom:16px;z-index:2}
+
 /* RODAPÉ */
 .fuss{background:var(--berry);color:var(--marfim);padding:clamp(60px,8vw,100px) var(--pad) 30px;overflow:hidden}
-.fuss-gross{font:400 120px/1 "Pinyon Script",cursive;margin:0;white-space:nowrap;padding:.1em 0}
+.fuss-gross{font:400 120px/1.15 "Pinyon Script",cursive;margin:0 auto;white-space:nowrap;padding:.08em .14em .12em;width:max-content;max-width:100%;color:transparent;background:linear-gradient(100deg,#fdf7f5 0%,#fdf7f5 42%,#f3c97a 48%,#fff6dc 50%,#f3c97a 52%,#fdf7f5 58%,#fdf7f5 100%) 100% 0/280% 100% no-repeat;-webkit-background-clip:text;background-clip:text;clip-path:inset(0 100% 0 0);transition:clip-path 2.4s cubic-bezier(.65,0,.35,1)}
+.fuss-gross.sicht{clip-path:inset(0 -2% 0 0);animation:schrift-glanz 4.8s var(--seno) 2.2s infinite}
+@keyframes schrift-glanz{0%{background-position:100% 0}55%,100%{background-position:0% 0}}
 .fuss-zeile{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:50px;padding-top:24px;border-top:1px solid rgba(253,247,245,.15);font-size:14px;color:rgba(253,247,245,.7)}
 .fuss-zeile a{text-decoration:none;margin-right:10px;display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
 [data-aviso]{opacity:.7}
@@ -259,7 +282,10 @@ section{position:relative}
   .menu{display:none}
   .topo .btn{min-height:42px;padding:0 16px}
   .hero{min-height:max(100svh,760px)}
-  .regua,.karte,.zaehler{display:none}
+  .regua,.zaehler{display:none}
+  .etikett{top:30%}
+  .karte{display:block;top:auto;bottom:150px;right:12px;width:132px;padding:6px;border-radius:16px;z-index:4;transform:rotate(3deg)}
+  .karte div{padding:8px 2px 2px}.karte strong{font-size:14px;line-height:1.15}.karte .seta{display:none}
   .hero-text{left:var(--pad);right:var(--pad);top:96px;width:auto;text-align:left}
   .hero h1{font-size:clamp(32px,9vw,44px);margin:12px 0 0}
   .hero-text p,.hero-knoepfe{display:none}
@@ -278,7 +304,9 @@ section{position:relative}
 @media (min-width:901px){.mobil-cta{display:none}}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
+  .laufband{overflow-x:auto}
   .riesig span,.hero h1 .z>span,.einblend,.auf,.spiegel,.w,.stufe{opacity:1!important;transform:none!important}
+  .fuss-gross{clip-path:none!important;color:var(--marfim)!important;background:none!important}
   .spiegel{transform:translateX(-50%)!important}
 }
 </style>
@@ -309,27 +337,24 @@ section{position:relative}
   <div class="spiegel" id="spiegel" style="--x:50%">
     <div class="licht" aria-hidden="true"></div>
     <div class="glas">
-      <img src="media/nachher-v2.webp" alt="Nachher: lange blonde Wellen mit 100 g Echthaar-Extensions" width="720" height="1280" fetchpriority="high">
-      <div class="vor"><img src="media/vorher-v2.webp" alt="Vorher: kurzes Ombré-Haar, dieselbe Kundin im selben Stuhl" width="720" height="1280"></div>
-      <span class="etikett l" aria-hidden="true">Vorher</span><span class="etikett r" aria-hidden="true">Nachher</span>
-      <div class="griff" aria-hidden="true"><b><svg width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="#2b0b1a" stroke-width="1.6"><path d="M6 1 1 6l5 5M16 1l5 5-5 5"/></svg></b></div>
+      <img src="media/toni-sessel-v3.webp" alt="Toni Krasimirova, Inhaberin, in ihrem Salon in Olten" width="1080" height="1920" fetchpriority="high" style="object-position:50% 40%;transform:none">
     </div>
-    <label class="vh" for="regler">Vorher und Nachher vergleichen</label>
-    <input type="range" id="regler" min="0" max="100" value="50">
-    <div class="spiegel-dica" aria-hidden="true">← Ziehen · 100 g Echthaar →</div>
+    <div class="spiegel-dica">Toni Krasimirova · Inhaberin</div>
   </div>
 
   <a class="karte einblend" href="#reels">
-    <video src="media/hero.mp4" poster="media/hero.webp" muted loop playsinline autoplay preload="metadata" aria-label="Rundgang durch den Salon"></video>
+    <video src="media/hero-v3.mp4" poster="media/hero-v3.webp" muted loop playsinline autoplay preload="metadata" aria-label="Rundgang durch den Salon"></video>
     <div><strong>Willkommen in der pinken Welt</strong><span class="seta"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11 11 3M5 3h6v6"/></svg></span></div>
   </a>
   <div class="zaehler einblend" aria-hidden="true">01<i></i>09</div>
   <div class="mobil-cta"><a class="btn" href="https://salonkee.ch/salon/beauty-center-toni-krasimirova" target="_blank" rel="noopener"><i></i>Termin buchen</a><a class="btn leer" href="#preise">Preise</a></div>
 </section>
 
+<div class="laufband" aria-label="Unsere Leistungen"><div class="lauf"><div style="display:flex"><span>Echthaar-Extensions<b>✦</b></span><span>Weft Extensions<b>✦</b></span><span>Keratin Bonds<b>✦</b></span><span>Balayage<b>✦</b></span><span>Haarfarbe<b>✦</b></span><span>BIAB<b>✦</b></span><span>Gel Nägel<b>✦</b></span><span>Pediküre<b>✦</b></span><span>Brow Lifting<b>✦</b></span><span>Wimpernlifting<b>✦</b></span><span>Hochsteckfrisur<b>✦</b></span></div><div style="display:flex" aria-hidden="true"><span>Echthaar-Extensions<b>✦</b></span><span>Weft Extensions<b>✦</b></span><span>Keratin Bonds<b>✦</b></span><span>Balayage<b>✦</b></span><span>Haarfarbe<b>✦</b></span><span>BIAB<b>✦</b></span><span>Gel Nägel<b>✦</b></span><span>Pediküre<b>✦</b></span><span>Brow Lifting<b>✦</b></span><span>Wimpernlifting<b>✦</b></span><span>Hochsteckfrisur<b>✦</b></span></div></div></div>
+
 <section class="star wrap" aria-labelledby="star-t">
   <span class="k-caps auf">Willkommen bei Toni</span>
-  <h2 class="gross auf" id="star-t" style="margin-top:24px">Hier bist du nicht einfach <span class="pille"><img src="media/toni-wand.webp" alt="" loading="lazy" width="720" height="1280"></span> eine Kundin. Hier bist du <em>unser Star</em> <span class="pille"><img src="media/salon-2-m.webp" alt="" loading="lazy" width="800" height="616"></span></h2>
+  <h2 class="gross auf" id="star-t" style="margin-top:24px">Hier bist du nicht einfach <span class="pille"><img src="media/toni-wand-v3.webp" alt="" loading="lazy" width="1080" height="1920"></span> eine Kundin. Hier bist du <em>unser Star</em> <span class="pille"><img src="media/salon-2-m.webp" alt="" loading="lazy" width="800" height="616"></span></h2>
   <div class="fakten">
     <div class="auf"><b>13 Jahre</b><span>Beauty-Erfahrung</span></div>
     <div class="auf"><b>55–65 cm</b><span>Echthaar in vielen Farben</span></div>
@@ -342,7 +367,7 @@ section{position:relative}
   <div class="ext-grid">
     <div class="ext-bild">
       <figure class="bogen" style="margin:0">
-        <video data-src="media/kaefig.mp4" poster="media/toni-kaefig.webp" muted loop playsinline preload="none" aria-label="Toni mit Echthaar-Tressen im Salon"></video>
+        <video data-src="media/kaefig-v3.mp4" poster="media/toni-kaefig-v3.webp" muted loop playsinline preload="none" aria-label="Toni mit Echthaar-Tressen im Salon"></video>
         <figcaption>Toni · Echthaar-Tressen</figcaption>
       </figure>
     </div>
@@ -371,14 +396,14 @@ section{position:relative}
     <p>Direkt aus unserem Instagram. Antippen für Ton.</p>
   </div>
   <div class="schiene" id="schiene">
-    <figure class="reel" style="background-image:url(media/reel-DgPCAFSJJmn.webp)"><video data-src="media/reel-DgPCAFSJJmn.mp4" poster="media/reel-DgPCAFSJJmn.webp" muted loop playsinline preload="none"></video><figcaption>Tressen, sauber eingenäht</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
-    <figure class="reel" style="background-image:url(media/reel-Dey2hmSoT4w.webp)"><video data-src="media/reel-Dey2hmSoT4w.mp4" poster="media/reel-Dey2hmSoT4w.webp" muted loop playsinline preload="none"></video><figcaption>Butterfly Weft Extensions</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
-    <figure class="reel" style="background-image:url(media/reel-DfEWY99pidN.webp)"><video data-src="media/reel-DfEWY99pidN.mp4" poster="media/reel-DfEWY99pidN.webp" muted loop playsinline preload="none"></video><figcaption>Cherry Mocha</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
-    <figure class="reel" style="background-image:url(media/reel-DfgrKlIpQ1t.webp)"><video data-src="media/reel-DfgrKlIpQ1t.mp4" poster="media/reel-DfgrKlIpQ1t.webp" muted loop playsinline preload="none"></video><figcaption>Blonde Wellen</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
-    <figure class="reel" style="background-image:url(media/reel-DfytPPuJ_GL.webp)"><video data-src="media/reel-DfytPPuJ_GL.mp4" poster="media/reel-DfytPPuJ_GL.webp" muted loop playsinline preload="none"></video><figcaption>Cherry Red</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
-    <figure class="reel" style="background-image:url(media/reel-De8qIgOIvUQ.webp)"><video data-src="media/reel-De8qIgOIvUQ.mp4" poster="media/reel-De8qIgOIvUQ.webp" muted loop playsinline preload="none"></video><figcaption>Butterfly Cut</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
-    <figure class="reel" style="background-image:url(media/reel-DgDLZEFIX05.webp)"><video data-src="media/reel-DgDLZEFIX05.mp4" poster="media/reel-DgDLZEFIX05.webp" muted loop playsinline preload="none"></video><figcaption>Gel Nägel</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
-    <figure class="reel" style="background-image:url(media/reel-Dfcwz_PIPmn.webp)"><video data-src="media/reel-Dfcwz_PIPmn.mp4" poster="media/reel-Dfcwz_PIPmn.webp" muted loop playsinline preload="none"></video><figcaption>Brow Lifting</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
+    <figure class="reel" style="background-image:url(media/reel-DgPCAFSJJmn-v3.webp)"><video data-src="media/reel-DgPCAFSJJmn-v3.mp4" poster="media/reel-DgPCAFSJJmn-v3.webp" muted loop playsinline preload="none"></video><figcaption>Tressen, sauber eingenäht</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
+    <figure class="reel" style="background-image:url(media/reel-Dey2hmSoT4w-v3.webp)"><video data-src="media/reel-Dey2hmSoT4w-v3.mp4" poster="media/reel-Dey2hmSoT4w-v3.webp" muted loop playsinline preload="none"></video><figcaption>Butterfly Weft Extensions</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
+    <figure class="reel" style="background-image:url(media/reel-DfEWY99pidN-v3.webp)"><video data-src="media/reel-DfEWY99pidN-v3.mp4" poster="media/reel-DfEWY99pidN-v3.webp" muted loop playsinline preload="none"></video><figcaption>Cherry Mocha</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
+    <figure class="reel" style="background-image:url(media/reel-DfgrKlIpQ1t-v3.webp)"><video data-src="media/reel-DfgrKlIpQ1t-v3.mp4" poster="media/reel-DfgrKlIpQ1t-v3.webp" muted loop playsinline preload="none"></video><figcaption>Blonde Wellen</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
+    <figure class="reel" style="background-image:url(media/reel-DfytPPuJ_GL-v3.webp)"><video data-src="media/reel-DfytPPuJ_GL-v3.mp4" poster="media/reel-DfytPPuJ_GL-v3.webp" muted loop playsinline preload="none"></video><figcaption>Cherry Red</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
+    <figure class="reel" style="background-image:url(media/reel-De8qIgOIvUQ-v3.webp)"><video data-src="media/reel-De8qIgOIvUQ-v3.mp4" poster="media/reel-De8qIgOIvUQ-v3.webp" muted loop playsinline preload="none"></video><figcaption>Butterfly Cut</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
+    <figure class="reel" style="background-image:url(media/reel-DgDLZEFIX05-v3.webp)"><video data-src="media/reel-DgDLZEFIX05-v3.mp4" poster="media/reel-DgDLZEFIX05-v3.webp" muted loop playsinline preload="none"></video><figcaption>Gel Nägel</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
+    <figure class="reel" style="background-image:url(media/reel-Dfcwz_PIPmn-v3.webp)"><video data-src="media/reel-Dfcwz_PIPmn-v3.mp4" poster="media/reel-Dfcwz_PIPmn-v3.webp" muted loop playsinline preload="none"></video><figcaption>Brow Lifting</figcaption><button class="ton" type="button" aria-label="Ton ein oder aus"><svg class="aus" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 9l5 6M22 9l-5 6"/></svg><svg class="an" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b0b1a" stroke-width="1.8"><path d="M4 9h4l5-4v14l-5-4H4zM17 8a5 5 0 0 1 0 8M19.5 5.5a9 9 0 0 1 0 13"/></svg></button></figure>
   </div>
 </section>
 
@@ -395,7 +420,7 @@ section{position:relative}
   </div>
 
   <div class="tafel" role="tabpanel" id="t-vip" aria-labelledby="r-vip">
-    <div class="tafel-bild"><img src="media/toni-wand.webp" alt="Toni an der Rosenwand mit Echthaar-Tressen" loading="lazy" width="720" height="1280"></div>
+    <div class="tafel-bild"><img src="media/toni-wand-v3.webp" alt="Toni an der Rosenwand mit Echthaar-Tressen" loading="lazy" width="1080" height="1920"></div>
     <div><h3 translate="no">PINK VIP</h3><p>Unsere Pakete für den grossen Auftritt.</p>
       <ul class="karte-preis">
         <li><span>PINK Nails Deluxe – BIAB Hände &amp; Füsse</span><b>CHF 198</b></li>
@@ -424,7 +449,7 @@ section{position:relative}
       </ul></div>
   </div>
   <div class="tafel" role="tabpanel" id="t-ext" aria-labelledby="r-ext" hidden>
-    <div class="tafel-bild"><img src="media/toni-kaefig.webp" alt="Toni mit blonden Echthaar-Tressen" loading="lazy" width="720" height="1280"></div>
+    <div class="tafel-bild"><img src="media/toni-kaefig-v3.webp" alt="Toni mit blonden Echthaar-Tressen" loading="lazy" width="1080" height="1920"></div>
     <div><h3>Extensions</h3><p>Echthaar, sauber eingenäht oder mit Keratin Bonds.</p>
       <ul class="karte-preis">
         <li><span>Weft Extensions 100 g Echthaar inkl. Einnähen</span><b>CHF 590</b></li>
@@ -457,7 +482,7 @@ section{position:relative}
       </ul></div>
   </div>
   <div class="tafel" role="tabpanel" id="t-lash" aria-labelledby="r-lash" hidden>
-    <div class="tafel-bild"><img src="media/reel-Dfcwz_PIPmn.webp" alt="Brow Lifting im Beauty Center Toni" loading="lazy" width="432" height="768"></div>
+    <div class="tafel-bild"><img src="media/reel-Dfcwz_PIPmn-v3.webp" alt="Brow Lifting im Beauty Center Toni" loading="lazy" width="540" height="960"></div>
     <div><h3>Lashes &amp; Brows</h3><p>Der Rahmen für deinen Blick.</p>
       <ul class="karte-preis">
         <li><span>Wimpernlifting</span><b>ab CHF 90</b></li>
@@ -472,7 +497,7 @@ section{position:relative}
 
 <section class="wrap" aria-labelledby="toni-t">
   <div class="geschichte">
-    <div class="portrait auf"><img src="media/toni-empfang.webp" alt="Toni Krasimirova am Empfang ihres Salons in Olten" loading="lazy" width="720" height="1280"></div>
+    <div class="portrait auf"><img src="media/toni-empfang-v3.webp" alt="Toni Krasimirova am Empfang ihres Salons in Olten" loading="lazy" width="1080" height="1920"></div>
     <div>
       <span class="k-caps">05 · Über Toni</span>
       <h2 class="h2 auf" id="toni-t" style="margin-top:20px">Eine Mama, ihr Sohn und <em>ein grosser Traum.</em></h2>
@@ -547,6 +572,12 @@ section{position:relative}
       <a class="btn leer" href="https://www.instagram.com/beautycenter.toni/" target="_blank" rel="noopener">Instagram</a>
     </div>
   </div>
+  <div class="karte-map">
+    <img src="media/karte-olten.webp" alt="Karte: Beauty Center Toni an der Neumattstrasse 1 in Olten, nahe Ziegelfeldstrasse" loading="lazy" width="1180" height="700">
+    <small class="osm">© OpenStreetMap-Mitwirkende</small>
+    <div class="pin" aria-hidden="true"><span>Beauty Center Toni</span><i></i></div>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Neumattstrasse+1+4600+Olten" target="_blank" rel="noopener"><i></i>Route planen</a>
+  </div>
 </section>
 </main>
 
@@ -559,9 +590,8 @@ section{position:relative}
 </footer>
 
 <script type="application/json" id="kinora-teste">[
-{"nome":"espelho antes e depois","passos":[{"rolar":"#spiegel"},{"esperar":800},{"arrastar":["#spiegel",-120,0]},{"esperar":400},{"muda":".vor"}]},
 {"nome":"abas de preço mudam a parede","passos":[{"rolar":"#preise"},{"clicar":"#r-naegel"},{"esperar":900},{"visivel":"#t-naegel"},{"some":"#t-vip"},{"muda":"#preise"}]},
-{"nome":"reel toca com som","passos":[{"rolar":"#reels"},{"esperar":900},{"clicar":".reel .ton"},{"esperar":500},{"conta":[".reel.laut",1]}]},
+{"nome":"reel toca com som","passos":[{"rolar":"#reels"},{"passar":"#schiene"},{"esperar":900},{"clicar":".reel .ton"},{"esperar":500},{"conta":[".reel.laut",1]}]},
 {"nome":"galeria avança","passos":[{"rolar":"#salon"},{"esperar":600},{"clicar":"[data-welt='1']"},{"esperar":900},{"muda":"#welt"}]}
 ]</script>
 <script>
@@ -574,28 +604,7 @@ section{position:relative}
   const topo = document.getElementById("topo");
   addEventListener("scroll", () => topo.classList.toggle("solido", scrollY > 40), { passive: true });
 
-  /* espelho: antes / depois */
-  const sp = document.getElementById("spiegel"), regler = document.getElementById("regler");
-  let x = 50, ziel = 50, aktiv = false, zuletzt = -1e9;
-  const setze = v => { x = Math.max(0, Math.min(100, v)); sp.style.setProperty("--x", x + "%"); regler.value = Math.round(x); };
-  const ausZeiger = e => { const r = sp.getBoundingClientRect(); return (e.clientX - r.left) / r.width * 100; };
-  sp.addEventListener("pointerdown", e => { aktiv = true; zuletzt = performance.now(); sp.setPointerCapture(e.pointerId); ziel = ausZeiger(e); });
-  sp.addEventListener("pointermove", e => { if (aktiv || e.pointerType === "mouse") { zuletzt = performance.now(); ziel = ausZeiger(e); } });
-  const los = () => { aktiv = false; };
-  sp.addEventListener("pointerup", los); sp.addEventListener("pointercancel", los);
-  regler.addEventListener("input", () => { zuletzt = performance.now(); ziel = +regler.value; });
-  sp.tabIndex = -1;
-  let heroSicht = true;
-  new IntersectionObserver(([e]) => { heroSicht = e.isIntersecting; }).observe(hero);
-  const t0 = performance.now();
-  (function schleife(t) {
-    if (heroSicht) {
-      if (!ruhig && t - zuletzt > 2600) ziel = 50 + 38 * Math.sin((t - t0) / 1900);
-      setze(x + (ziel - x) * 0.12);
-    }
-    requestAnimationFrame(schleife);
-  })(t0);
-  if (ruhig) setze(50);
+  const sp = document.getElementById("spiegel");
 
   /* entrada ao rolar */
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("sicht"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -10% 0px" });
@@ -670,7 +679,7 @@ section{position:relative}
 
   /* paralaxe na rolagem */
   if (!ruhig) {
-    const par = [[".riesig", .22], [".hero-rosen", .12], [".hero-text", -.08], [".karte", .3], [".zaehler", .15]].map(([q, k]) => [document.querySelector(q), k]).filter(a => a[0]);
+    const par = [[".riesig", .22], [".hero-rosen", .12], [".karte", .3], [".zaehler", .15]].map(([q, k]) => [document.querySelector(q), k]).filter(a => a[0]);
     const innen = [...document.querySelectorAll(".bogen video,.portrait img,.tafel-bild img,.welt-band img")];
     const gs = document.querySelector(".gs-karte"), fuss = document.querySelector(".fuss-gross");
     let tick = false;
@@ -694,9 +703,32 @@ section{position:relative}
     hero.addEventListener("pointerleave", () => { sp.style.setProperty("--ry", "0deg"); sp.style.setProperty("--rx", "0deg"); });
   }
 
+
+  /* carrossel de reels anda sozinho (para quando a pessoa mexe ou liga o som) */
+  const sch = document.getElementById("schiene");
+  if (sch && !ruhig) {
+    let pos = sch.scrollLeft, dir = 1, pausa = 0, sichtbar = false, ultimo = performance.now();
+    const halt = (ms = 3500) => { pausa = performance.now() + ms; sch.style.scrollSnapType = ""; };
+    ["pointerdown", "touchstart", "wheel"].forEach(ev => sch.addEventListener(ev, () => halt(), { passive: true }));
+    sch.addEventListener("mouseenter", () => halt(1e9)); sch.addEventListener("mouseleave", () => halt(1200));
+    new IntersectionObserver(([e]) => { sichtbar = e.isIntersecting; }, { threshold: .2 }).observe(sch);
+    (function laufen(t) {
+      const dt = Math.min(50, t - ultimo); ultimo = t;
+      if (sichtbar && t > pausa && !document.querySelector(".reel.laut")) {
+        if (sch.style.scrollSnapType !== "none") { sch.style.scrollSnapType = "none"; pos = sch.scrollLeft; }
+        const max = sch.scrollWidth - sch.clientWidth;
+        pos += dir * dt * 0.045;
+        if (pos >= max) { pos = max; dir = -1; } else if (pos <= 0) { pos = 0; dir = 1; }
+        sch.scrollLeft = pos;
+      } else pos = sch.scrollLeft;
+      requestAnimationFrame(laufen);
+    })(ultimo);
+  }
+
   /* letreiro do rodapé cabe inteiro */
   const fg = document.querySelector(".fuss-gross");
-  const caber = () => { fg.style.fontSize = "100px"; fg.style.fontSize = (100 * fg.parentElement.clientWidth / fg.scrollWidth * .98).toFixed(1) + "px"; };
+  const caber = () => { const cs = getComputedStyle(fg.parentElement), livre = fg.parentElement.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight); fg.style.maxWidth = "none"; fg.style.fontSize = "100px"; fg.style.fontSize = Math.min(240, 100 * livre / fg.scrollWidth * .97).toFixed(1) + "px"; fg.style.maxWidth = ""; };
+  new IntersectionObserver(([e], o) => { if (e.isIntersecting) { fg.classList.add("sicht"); o.disconnect(); } }, { threshold: .3 }).observe(fg.parentElement);
   document.fonts.ready.then(caber); addEventListener("resize", caber);
 
   /* horário ao vivo (hora de Zurique) */
